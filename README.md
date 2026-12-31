@@ -2,8 +2,8 @@
 
 **I automate everything I can.**
 
-I'm a Staff Tech Lead at Rivian and Volkswagen Group Technologies, with 10+ years
-of experience in software and systems. My trade is hardware-in-the-loop (HIL) test automation: real hardware, simulated world,
+I'm a Staff Tech Lead with 10+ years of experience in software and systems.
+My trade is hardware-in-the-loop (HIL) test automation: real hardware, simulated world,
 tests that run themselves.
 
 For fun, I build full stack and web apps. I'm a father of two in the Irvine, CA area.
