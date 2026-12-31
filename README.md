@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Chris 👋
 
-<!--
-**chrvsd/chrvsd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**I automate everything I can.**
 
-Here are some ideas to get you started:
+I'm a Staff Tech Lead at Rivian and Volkswagen Group Technologies. My trade is
+hardware-in-the-loop (HIL) test automation: real hardware, simulated world,
+tests that run themselves.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+For fun, I build full stack and web apps. I'm a father of two in the Irvine, CA area.
+
+## What I'm building
+
+- **[Nakag.ai](https://nakag.ai)**: see which chart rules work on your stock, and get told when they fire.
+  Open source parts: [core](https://github.com/loubylabs/nakagai) · [edge](https://github.com/loubylabs/nakagai-edge) · [agent skills](https://github.com/loubylabs/nakagai-skills)
+- **[Louby Learn](https://louby.xyz)**: learning activities for pre-K kids, on screen or on paper
+- **[TonieFi](https://github.com/loubylabs/Toniefi)**: put your own stories on a Creative Tonie
+- **[Skills](https://github.com/chrvsd/skills)**: skills I write for AI agents
+- 🐕 Dabbling with Unitree robots and GPS control
+
+## In the homelab
+
+- 🖥️ **Unraid server**: storage, Docker apps, and virtual machines
+- 🏠 **Home Assistant**: motorized blinds over Ethernet are next
+- 🛡️ **Raspberry Pi**: blocks ads for the whole house
+- 🍎 **Mac build farm**: three Macs that run my CI jobs
+- 🔒 **Tailscale**: connects it all
+- 🧱 **3D printer**: for custom parts
+
+<sub>These are personal projects. They are not connected to my employer.</sub>
