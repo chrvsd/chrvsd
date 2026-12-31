@@ -20,7 +20,7 @@ For fun, I build full stack and web apps. I'm a father of two in the Irvine, CA 
 ## In the homelab
 
 - 🖥️ **Unraid server**: storage, Docker apps, and virtual machines
-- 🏠 **Home Assistant**: motorized blinds over Ethernet are next
+- 🏠 **Smart home**: Home Assistant on my own server, so the house runs locally and not in someone else's cloud
 - 🛡️ **Raspberry Pi**: blocks ads for the whole house
 - 🍎 **Mac minis**: several of them run my CI jobs and do the heavy compute for Nakag.ai,
   like scanning the market and replaying chart rules over years of price history
