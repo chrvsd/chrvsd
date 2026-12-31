@@ -28,7 +28,7 @@ For fun, I build full stack and web apps. I'm a father of two in the Irvine, CA 
 - 🍎 **Mac minis**: several of them run my CI jobs and do the heavy compute for Nakag.ai,
   like scanning the market and replaying chart rules over years of price history
 - 🔒 **Tailscale**: connects it all
-- 🧱 **3D printer**: for custom parts
+- 🧱 **3D printing**: a Bambu Lab P2S for custom hardware enclosures and parts
 
 ## Away from the keyboard
 
