@@ -22,7 +22,8 @@ For fun, I build full stack and web apps. I'm a father of two in the Irvine, CA 
 - 🖥️ **Unraid server**: storage, Docker apps, and virtual machines
 - 🏠 **Home Assistant**: motorized blinds over Ethernet are next
 - 🛡️ **Raspberry Pi**: blocks ads for the whole house
-- 🍎 **Mac build farm**: three Macs that run my CI jobs
+- 🍎 **Mac minis**: several of them run my CI jobs and do the heavy compute for Nakag.ai,
+  like scanning the market and replaying chart rules over years of price history
 - 🔒 **Tailscale**: connects it all
 - 🧱 **3D printer**: for custom parts
 
