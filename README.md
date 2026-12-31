@@ -11,10 +11,11 @@ For fun, I build full stack and web apps. I'm a father of two in the Irvine, CA 
 ## What I'm building
 
 - **[Nakag.ai](https://nakag.ai)**: see which chart rules work on your stock, and get told when they fire.
-  Open source parts: [core](https://github.com/loubylabs/nakagai) · [edge](https://github.com/loubylabs/nakagai-edge) · [agent skills](https://github.com/loubylabs/nakagai-skills)
+  Open source parts: [core](https://github.com/loubylabs/nakagai) · [edge](https://github.com/loubylabs/nakagai-edge)
+- **[Nakag.ai skills](https://github.com/loubylabs/nakagai-skills)**: ten skills that let your AI agent check a stock,
+  or test a trading idea on past prices and show the honest count
 - **[Louby Learn](https://louby.xyz)**: learning activities for pre-K kids, on screen or on paper
 - **[TonieFi](https://github.com/loubylabs/Toniefi)**: put your own stories on a Creative Tonie
-- **[Skills](https://github.com/chrvsd/skills)**: skills I write for AI agents
 - 🐕 Dabbling with Unitree robots and GPS control
 
 ## In the homelab
