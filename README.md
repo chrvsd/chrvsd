@@ -1,6 +1,6 @@
 # Hi, I'm Chris 👋
 
-**I automate everything I can.**
+**I automate all the things**
 
 I'm a Staff Tech Lead with 10+ years of experience in software and systems.
 My trade is hardware-in-the-loop (HIL) test automation: real hardware, simulated world,
