@@ -15,7 +15,7 @@ For fun, I build full stack and web apps. I'm a father of two in the Irvine, CA 
 - **[Nakag.ai skills](https://github.com/loubylabs/nakagai-skills)**: ten skills that let your AI agent check a stock,
   or test a trading idea on past prices and show the honest count
 - **[Louby Learn](https://louby.xyz)**: learning activities for pre-K kids, on screen or on paper
-- **[TonieFi](https://github.com/loubylabs/Toniefi)**: put your own stories on a Creative Tonie
+- **[TonieFi](https://github.com/loubylabs/Toniefi)**: rip Youtube & Spotify podcasts onto Creative Tonies
 - 🐕 Dabbling with Unitree robots and GPS control
 
 ## In the homelab
